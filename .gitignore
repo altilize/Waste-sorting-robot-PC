@@ -1,5 +1,22 @@
-# Mengabaikan file dengan nama tertentu
+# Model weights (not committed)
 best.onnx
+*.onnx
+*.pt
+
+# Local test scripts and runtime output
 test.py
 /logging/
 /new_main_bima/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
